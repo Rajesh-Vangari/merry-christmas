@@ -130,6 +130,7 @@ body{background:linear-gradient(180deg,var(--sky1) 0%,var(--sky2) 55%,var(--sky3
 .sheet li .ic{flex:none;width:28px;text-align:center}
 @keyframes slide{to{opacity:1;transform:none}}
 .stamp{position:absolute;top:18px;right:16px;width:96px;padding:6px 4px;border:3px double #c0182a;border-radius:8px;color:#c0182a;font:700 13px/1.2 Fredoka,sans-serif;text-align:center;transform:rotate(12deg);opacity:0;animation:stamp .5s cubic-bezier(.3,1.6,.5,1) 1.3s forwards;background:rgba(255,255,255,.4)}
+@media(max-width:600px){.stamp{position:static;float:right;margin:4px 0 8px 10px;width:84px;font-size:11px}.sheet h2{padding-right:0}}
 @keyframes stamp{from{transform:rotate(12deg) scale(3);opacity:0}to{transform:rotate(12deg) scale(1);opacity:.85}}
 .sign{font:400 clamp(30px,4vw,38px)/1.1 "Great Vibes",cursive;color:var(--red2);margin-top:4px}
 .track{margin:18px 0 6px;background:#fff;border-radius:12px;padding:14px 16px;font:15px/1.4 Fredoka,sans-serif;color:#3a2817;box-shadow:inset 0 0 0 2px #ecdcbf}
@@ -151,6 +152,7 @@ body{background:linear-gradient(180deg,var(--sky1) 0%,var(--sky2) 55%,var(--sky3
 </style>
 
 <canvas id="stars"></canvas>
+<canvas id="fx"></canvas>
 <div class="moon"></div>
 
 <svg class="land" viewBox="0 0 1200 300" preserveAspectRatio="none" aria-hidden="true">
